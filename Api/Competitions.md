@@ -27,7 +27,7 @@
 
 ### Routes ###
 
-- `GET api/v1/competitions?state=['Active','Scheduled','Completed','Canceled']` - Get all competitions by default, with identifier `id` if no query parameters are passed in http request. This request can be filtered by state of competition on query parameter `state` if is passed into http request. The state parameter can have four values:
+- `GET /competitions?state=['Active','Scheduled','Completed','Canceled']` - Get all competitions by default, with identifier `id` if no query parameters are passed in http request. This request can be filtered by state of competition on query parameter `state` if is passed into http request. The state parameter can have four values:
 
 	- `Active` - Get all active competitions. This workouts are just created and aren`t yet scheduled.
 	
@@ -38,7 +38,7 @@
 	- `Canceled`  - Get all canceled competitions.
 <p/>
 
-- `POST api/v1/competitions` - Creates a new competition, given the follow parameters in Json Object format:
+- `POST /competitions` - Creates a new competition, given the follow parameters in Json Object format:
 	
 	- `"scheduledDate"` - Required field. Describes the Date that begins the competition.
 	 
@@ -53,7 +53,7 @@
 <p/>
 
 
-- `PUT api/v1/competitions` - Updates a competition with identifier `id`, given the follow parameters:
+- `PUT /competitions` - Updates a competition with identifier `id`, given the follow parameters:
 	
 	- `"scheduledDate"`
 	
@@ -65,16 +65,16 @@
 
 <p/> 
 
-- `GET api/v1/competitions/:id/athletes` - Get all the athletes that are registered in competition with identifier `id`.
+- `GET /competitions/:id/athletes` - Get all the athletes that are registered in competition with identifier `id`.
 
-- `GET api/v1/competitions/:id/coaches` - Get all the coaches that are registered in competition with identifier `id`.
+- `GET /competitions/:id/coaches` - Get all the coaches that are registered in competition with identifier `id`.
 
-- `GET api/v1/competitions/:id/events` - Get all the events of  competition with identifier `id`.
+- `GET /competitions/:id/events` - Get all the events of  competition with identifier `id`.
 
-- `POST api/v1/competitions/:id/events` - Adds a new [event](Events#event) in competition with identifier `id`.
+- `POST /competitions/:id/events` - Adds a new [event](Events#event) in competition with identifier `id`.
 
-- `GET api/v1/competitions/:id/products` - Get all the products of  competition with identifier `id`.
+- `GET /competitions/:id/products` - Get all the products of  competition with identifier `id`.
 
-- `POST api/v1/competitions/:id/products` - Adds a new [product](Products#product) in competition with identifier `id`.
+- `POST /competitions/:id/products` - Adds a new [product](Products#product) in competition with identifier `id`.
 
-- `GET api/v1/competitions/:id/results` - Get all the results of  competition with identifier `id`.
+- `GET /competitions/:id/results` - Get all the results of  competition with identifier `id`.

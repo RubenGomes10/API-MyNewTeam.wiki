@@ -94,12 +94,12 @@
 
 ### Routes ###
 
-- `GET /api/v1/users` - Get all users.
+- `GET /users` - Get all users.
 	 
-- `POST /api/v1/users` - Creates a new user, given require parameters specified above in [`userSchema`](Users#user) and [`accountSchema`](Users#account).
+- `POST /users` - Creates a new user, given require parameters specified above in [`userSchema`](Users#user) and [`accountSchema`](Users#account).
 
-- `GET /api/v1/users/:id` - Get the user with identifier `id`.
+- `GET /users/:id` - Get the user with identifier `id`.
 	
-- `PUT /api/v1/users/:id` - Updates the user with identifier `id`.
+- `PUT /users/:id` - Updates the user with identifier `id`.
 	
-- `DELETE /api/users/:id` - Deletes the user with identifier `id`. 
+- `DELETE /users/:id` - Deletes the user with identifier `id`. 

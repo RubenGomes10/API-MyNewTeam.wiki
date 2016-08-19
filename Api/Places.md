@@ -46,14 +46,14 @@
 
 ### Routes ###
 
-- `GET api/v1/places` - Get all places with identifier `id`.
+- `GET /places` - Get all places with identifier `id`.
 
-- `POST api/v1/events` - Creates a new place base on `address` and `google` fields specified above.
+- `POST /events` - Creates a new place base on `address` and `google` fields specified above.
 
-- `GET /api/v1/places/:id` - Get the place with identifier `id`.
+- `GET /places/:id` - Get the place with identifier `id`.
 
-- `PUT api/v1/places/:id` - Updates a place with identifier `id`.
+- `PUT /places/:id` - Updates a place with identifier `id`.
 
-- `DELETE /api/v1/places/:id` - Deletes an event with identifier `id`.
+- `DELETE /places/:id` - Deletes an event with identifier `id`.
 
  

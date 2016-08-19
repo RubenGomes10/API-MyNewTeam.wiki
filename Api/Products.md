@@ -25,16 +25,16 @@
 
 ### Routes ###
 
-- `GET api/v1/products` - Get all products.
+- `GET /products` - Get all products.
 	 
-- `POST api/v1/products` - Creates a new product, given the follow parameters in Json Object format:
+- `POST /products` - Creates a new product, given the follow parameters in Json Object format:
 	- `"name"` - Required field. Describes the name of product.
 	- `"quantity"` - Required field. Describes the quantity of resources of product to rent / buy. Default value is "0".
 	- `"price"` - Required field. Describes the price of product. Default value is "0.00".
 <p/>
 		
-- `GET api/v1/products/:id` - Get a product with identifier `id`.
+- `GET /products/:id` - Get a product with identifier `id`.
 	
-- `PUT api/v1/products/:id` - Updates a product with identifier `id`.
+- `PUT /products/:id` - Updates a product with identifier `id`.
 	
-- `DELETE api/products/:id` - Deletes a product with identifier `id`.
+- `DELETE /products/:id` - Deletes a product with identifier `id`.

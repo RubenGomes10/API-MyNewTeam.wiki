@@ -27,7 +27,7 @@
 
 ### Routes ###
 
-- `GET api/v1/workouts?state=['Open','Scheduled','Completed','Canceled']` - Get all workouts with identifier `id` by default if no query parameters are passed in http request. This request can be filtered by state of workout on query parameter `state` if is passed into http request. The state parameter can have four values:
+- `GET /workouts?state=['Open','Scheduled','Completed','Canceled']` - Get all workouts with identifier `id` by default if no query parameters are passed in http request. This request can be filtered by state of workout on query parameter `state` if is passed into http request. The state parameter can have four values:
 
 	- `Open` - Get all open workouts. This workouts are just created and aren`t yet scheduled.
 	- `Scheduled` - Get all scheduled workouts.
@@ -35,7 +35,7 @@
 	- `Canceled`  - Get all canceled workouts.
 
 <p/>
-- `POST api/v1/workouts` - Creates a new workout, given the follow parameters in Json Object format:
+- `POST /workouts` - Creates a new workout, given the follow parameters in Json Object format:
 	- `"title"` - Required field. Describes the title of Workout.
 	- `"duration"` - Required field. Describes the duration of Workout expressed in hours and minutes.	
 	- `"description"` - Required field. Describes the description of workout.
@@ -55,9 +55,9 @@
 		
 <p/>
 
-- `GET /api/v1/workouts/:id` - Get the workout with identifier `id`.
+- `GET /workouts/:id` - Get the workout with identifier `id`.
 
-- `PUT api/v1/workouts/:id` - Updates a workout with identifier `id`, given the follow parameters in Json Object format:
+- `PUT /workouts/:id` - Updates a workout with identifier `id`, given the follow parameters in Json Object format:
 	- `"title"` - Required field. Describes the title of Workout.
 	- `"duration"` - Required field. Describes the duration of Workout expressed in hours and minutes.	
 	- `"description"` - Required field. Describes the description of workout.
@@ -65,7 +65,7 @@
 	- `"state"` - Optional field. Describes the state of workout. By default his value are 'Open'. This state can have four values - ['Open', 'Scheduled', 'Completed', 'Canceled'].		
 		- Examples
  
-			> <pre>PUT /api/v1/workouts/5739d8065adfd9f813b962c8  
+			> <pre>PUT /workouts/5739d8065adfd9f813b962c8  
 			> 
 			>{  
 			>  "title": "Sprint workout",  
@@ -75,13 +75,13 @@
 			>  "state": "Scheduled"  
 			> }
 			>   
-			> PUT /api/v1/workouts/5739d8065adfd9f8133972c9  
+			> PUT /workouts/5739d8065adfd9f8133972c9  
 			> 
 			>{  
 			>  "state": "Completed"  
 			>}</pre>     
 <p/>
 
-- `DELETE /api/v1/workouts/:id` - Deletes a workout with identifier `id`.
+- `DELETE /workouts/:id` - Deletes a workout with identifier `id`.
 
  

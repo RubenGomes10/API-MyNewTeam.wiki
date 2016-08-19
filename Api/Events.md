@@ -31,7 +31,7 @@
 
 ### Routes ###
 
-- `GET api/v1/events` - Get all events with identifier `id`.
+- `GET /events` - Get all events with identifier `id`.
 
 - `POST api/v1/events` - Creates a new event, given the follow parameters in Json Object format:
 	- `"name"` - Require field. Describes the name of Step.
@@ -41,9 +41,9 @@
 			> <code>{ "name": "Step1", "description": "100 meter race }</code>
 <p/>
 
-- `GET /api/v1/events/:id` - Get the event with identifier `id`.
+- `GET /events/:id` - Get the event with identifier `id`.
 
-- `PUT api/v1/events/:id` - Updates an event with identifier `id`, given the follow parameters in Json Object format:
+- `PUT /events/:id` - Updates an event with identifier `id`, given the follow parameters in Json Object format:
 	- `"name"` - Optional field. Describes the name of Step.
 	- `"description"` - Optional field. Describes the description of Step.
 		- Example
@@ -53,6 +53,6 @@
 			> body { "name": "Step1", "description": "100 meter race }   
 <p/>
 
-- `DELETE /api/v1/events/:id` - Deletes an event with identifier `id`.
+- `DELETE /events/:id` - Deletes an event with identifier `id`.
 
  

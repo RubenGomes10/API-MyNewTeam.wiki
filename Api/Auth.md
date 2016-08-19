@@ -16,6 +16,6 @@
 
 ### Routes ###
 
-- `GET api/v1/getToken` - Get the token from the server for future Api authentication.
+- `GET /getToken` - Get the token from the server for future Api authentication.
 
 - The authentication is made by a middleware on the server side that intercepts the http-request and validates if the token it's correct or not. If the user as been successfully authenticated the middleware call the next function and the user can be perform some other requests to the Api. If the token it's incorrect a http-response it's back to the user with the information that the user has an invalid token. 

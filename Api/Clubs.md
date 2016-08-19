@@ -34,9 +34,9 @@
 
 ### Routes ###
 
-- `GET api/v1/clubs` - Get all clubs.
+- `GET /clubs` - Get all clubs.
 	 
-- `POST api/v1/clubs` - Creates a new club, given the follow parameters in Json Object format:
+- `POST /clubs` - Creates a new club, given the follow parameters in Json Object format:
 	- `"name"` - Required field. Describes the title of Club.
 	- `"description"` - Required field. Describes the description of Club.
 	- `"type"` - Optional field. Describes the desportive type of a club. The type can have multiple values. By default this value is "Athletics"
@@ -45,14 +45,14 @@
 
 <p/>
 		
-- `GET api/v1/clubs/:id` - Get the club with identifier `id`.
+- `GET /clubs/:id` - Get the club with identifier `id`.
 	
-- `PUT api/v1/clubs/:id` - Updates the club with identifier `id`.
+- `PUT /clubs/:id` - Updates the club with identifier `id`.
 	
-- `DELETE api/clubs/:id` - Deletes the club with identifier `id`.
+- `DELETE /clubs/:id` - Deletes the club with identifier `id`.
  
-- `GET api/v1/clubs/:id/athletes` - Get all athletes of a club with identifier `id`.
+- `GET /clubs/:id/athletes` - Get all athletes of a club with identifier `id`.
  
-- `GET api/v1/clubs/:id/coaches` - Get all coaches of a club with identifier `id`.		
+- `GET /clubs/:id/coaches` - Get all coaches of a club with identifier `id`.		
 
-- `GET api/v1/clubs/:id/managers` - Get all managers of a club with identifier `id`.
+- `GET /clubs/:id/managers` - Get all managers of a club with identifier `id`.
