@@ -1,6 +1,6 @@
 ## API ##
 
-- All Api routes are prefix with `{domain}/api/v1/`
+- All Api routes are prefix with `{domain}/`
 
 - Below you can find the specification routes for this Api: 
 
